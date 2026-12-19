@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Signoriello;Ruggiero;;;Ph.D.
+FN:Ruggiero Signoriello, Ph.D.
+TITLE:Computational Scientist - CFD & HPC
+EMAIL;TYPE=INTERNET:rsignoriello@outlook.com
+URL:https://ruggiero.signoriello.dev/
+X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/rsignoriello
+ADR;TYPE=WORK:;;;Houston;TX;;USA
+END:VCARD

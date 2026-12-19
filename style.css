@@ -168,6 +168,17 @@
   .avatar:not(:has(img)) { display: none; }
   .hero:not(:has(.avatar img)) { grid-template-columns: 1fr; }
 
+  .summary { margin: 0 0 56px; }
+  .summary .lead { max-width: 760px; margin: 0; }
+
+  /* contact card in the hero */
+  .contact-list { list-style: none; padding: 0; margin: 0 0 14px; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 17px; }
+  .contact-list li { display: flex; align-items: center; gap: 10px; }
+  .contact-list svg { width: 18px; height: 18px; fill: var(--accent); flex: none; }
+  .contact-list a { color: var(--text); text-decoration: none; }
+  .contact-list a:hover { color: var(--accent); text-decoration: underline; }
+  .btn[hidden] { display: none; }
+
   .buttons { display: flex; flex-wrap: wrap; gap: 10px; }
   .btn {
     display: inline-flex; align-items: center; gap: 8px;
@@ -330,6 +341,7 @@
     body { font-size: 16px; }
     header { padding: 48px 0 150px; }   /* bottom room for the horizontal band */
     .lead { font-size: 18px; }
+    .hero .buttons .btn { flex: 1 1 auto; justify-content: center; }   /* full-width contact buttons */
     section { padding: 56px 0; }
     nav a:not(.brand):nth-child(n+4) { display: none; }
   }
